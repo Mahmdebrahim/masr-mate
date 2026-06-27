@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer tailwind-base, primereact, tailwind-utilities;
+
+/* VITE ONLY: In "styled" mode you must add the PrimeReact Theme here. Do NOT include in "unstyled" mode */
+@import 'primereact/resources/themes/lara-light-blue/theme.css';
+
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
+
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+* ::-webkit-scrollbar {
+  width: 6px;
+}
+
+* ::-webkit-scrollbar-thumb {
+  background: #003366;
+  border-radius: 999px;
+}
+
+* ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+
+
+
+
+
+/* Override PrimeReact Styles to match Tailwind Design */
+
+/* 1.Dropdown */
+.custom-prime-dropdown.p-dropdown {
+  background-color: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 9999px !important;
+  padding: 0.75rem 1.25rem !important;
+  height: auto !important;
+  min-height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.custom-prime-dropdown.p-focus {
+  border-color: #003366 !important;
+  box-shadow: 0 0 0 1px #003366 !important;
+  outline: none !important;
+}
+
+.custom-prime-dropdown .p-dropdown-label {
+  color: #003366 !important;
+  font-size: 0.875rem !important;
+  padding: 0 !important;
+  line-height: 1.5 !important;
+}
+
+.custom-prime-dropdown .p-dropdown-label.p-placeholder {
+  color: #94A3B8 !important;
+}
+
+
+.custom-prime-dropdown .p-dropdown-trigger {
+  color: #003366 !important;
+  width: 1.5rem !important;
+}
+
+.p-dropdown-panel {
+  border-radius: 0.75rem !important;
+  border: 1px solid #E2E8F0 !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  margin-top: 0.25rem !important;
+  overflow: hidden;
+}
+
+.p-dropdown-item {
+  padding: 0.75rem 1rem !important;
+  color: #334155 !important;
+  font-size: 0.875rem !important;
+}
+
+.p-dropdown-item.p-highlight {
+  background-color: #F1F5F9 !important;
+  color: #003366 !important;
+  font-weight: 600 !important;
+}
+
+.p-dropdown-item:not(.p-highlight):not(.p-disabled):hover {
+  background-color: #F8FAFC !important;
+  color: #003366 !important;
+}
+
+/* ------------------------ */
+
+.custom-gold-rating .p-rating-icon.p-icon {
+  color: #FBB03B !important;
+}
+
+.custom-gold-rating .p-rating-icon-active.p-icon {
+  color: #FBB03B !important;
+  fill: #FBB03B !important;
+}
