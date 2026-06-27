@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Elements } from "@stripe/react-stripe-js";
-import { stripePromise } from "./stripe.js";
+import { stripePromise } from "./Stripe.js";
 import { api } from "../../../shared/services/api.js";
 import { useParams, useNavigate } from "react-router-dom";
 import { AlertTriangle, Lock } from "lucide-react";
